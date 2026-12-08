@@ -5,3 +5,6 @@
 # Draft content
 drafts/
 *.draft.mdx
+
+# Design system lock for agents, not a docs page
+DESIGN.md

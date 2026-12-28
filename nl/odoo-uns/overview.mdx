@@ -25,10 +25,10 @@ De connector scheidt berichtenverkeer, productie en voorraad. Zo gebruikt iedere
 
 | Onderdeel | Functie |
 | --- | --- |
-| UNS-basis (`smc_uns`) | Beheert uitgaande en inkomende berichten, ontvangstbevestigingen en het terugkoppelingslogboek. Biedt de gedeelde UNS-schermen en toegangsrollen. |
-| Productie-uitbreiding (`smc_mrp_uns`) | Voegt momentopnamen van orders en bewerkingen, terugmeldingsvelden en afzonderlijk toegestane productiehandelingen toe. Heeft de UNS-basis en Odoo Productie nodig. |
-| Voorraaduitbreiding (`smc_stock_uns`) | Optioneel. Voegt externe voorraadbronnen, waarnemingen, koppelingen en afzonderlijk toegestane voorraadhandelingen in Odoo toe. |
-| Uitbreiding productievoorraad (`smc_mrp_stock_uns`) | Optioneel. Verbindt toegestaan materiaalverbruik uit werkelijke partijen met de componentmutaties van een productieorder. |
+| UNS-basis | Beheert uitgaande en inkomende berichten, ontvangstbevestigingen en het terugkoppelingslogboek. Biedt de gedeelde UNS-schermen en toegangsrollen. |
+| Productie-uitbreiding | Voegt momentopnamen van orders en bewerkingen, terugmeldingsvelden en afzonderlijk toegestane productiehandelingen toe. Heeft de UNS-basis en Odoo Productie nodig. |
+| Voorraaduitbreiding | Optioneel. Voegt externe voorraadbronnen, waarnemingen, koppelingen en afzonderlijk toegestane voorraadhandelingen in Odoo toe. |
+| Uitbreiding productievoorraad | Optioneel. Verbindt toegestaan materiaalverbruik uit werkelijke partijen met de componentmutaties van een productieorder. |
 | Integratiedienst en UNS | Een afzonderlijk ingerichte dienst haalt berichten op en levert die via de gedeelde datalaag af. De Odoo-uitbreidingen voeren die dienst niet zelf uit. |
 
 ## Hoe lopen de gegevens?
@@ -71,7 +71,7 @@ Onder het menu **UNS** staan de uitgaande en inkomende berichten. Het **Terugkop
 | Terugmelding | Verwerking in Odoo |
 | --- | --- |
 | Voortgang en aantallen per bewerking | Vastleggen van de terugmelding van het ingestelde uitvoeringssysteem. |
-| Gemeten tijd, indien ingeschakeld | Registreren van tijd bij de bewerking. |
+| Gemeten tijd, indien ingeschakeld | Registreren van tijd bij de bewerking, waar ingericht ook op naam van de gekoppelde medewerker op de werkorder. |
 | Gereedmelding, indien toegestaan | Afronden van de bewerking of productieorder. |
 | Partijvoorraad, indien ingeschakeld | Vastleggen van waargenomen voorraad. Werkelijke voorraadboekingen vragen aparte toestemming. |
 
@@ -89,7 +89,7 @@ De connector ondersteunt **Odoo 19**. De zichtbare schermen en functies hangen a
 
 Volg [de productieorder en de terugmeldingen](/nl/odoo-uns/workflow). De [instellingen](/nl/odoo-uns/settings) beschrijven de afzonderlijke toestemmingen. Zie [problemen oplossen](/nl/odoo-uns/troubleshooting) als gegevens ontbreken.
 
-De [productpagina](https://sheetmetalconnect.com/integratie-odoo-uns-connector) beschrijft de mogelijkheden en de inrichting.
+De [productpagina](https://sheetmetalconnect.com/nl/integraties/odoo-uns-connector) beschrijft de mogelijkheden en de inrichting.
 
 <Columns cols={2}>
   <Card icon="diagram-project" title="Werking van de uitwisseling" href="/nl/odoo-uns/architecture">Lees waarom momentopnamen, beheer en terugmeldingen afzonderlijke resultaten hebben.</Card>

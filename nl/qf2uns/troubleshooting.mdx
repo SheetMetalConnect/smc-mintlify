@@ -7,13 +7,13 @@ description: "Volg een export via QuotationFactory, de Edge Connector, de UNS en
 Ontbreekt een project na een QF2UNS-export? Bepaal dan tot waar het zichtbaar is. De Edge Connector, de koppeling, de UNS en de ontvangende applicatie hebben ieder een eigen rol.
 
 ```mermaid
-flowchart TB
-  A{"Heeft QuotationFactory het project geëxporteerd?"} -->|"Nee of onbekend"| B["Controleer project en ingestelde exportroute"]
-  A -->|"Ja"| C{"Heeft de Edge Connector de bestanden geleverd?"}
-  C -->|"Nee"| D["Controleer de uitwisseling met de Edge Connector"]
-  C -->|"Ja"| E{"Staan de projectgegevens in de UNS?"}
-  E -->|"Nee"| F["Controleer verwerking en UMH-ingang"]
-  E -->|"Ja"| G["Controleer de ontvangende applicatie en afnemer"]
+flowchart TD
+  A{"Geëxporteerd in QuotationFactory?"} -->|"Nee of onbekend"| B["Controleer project en exportroute"]
+  A -->|"Ja"| C{"Bestanden geleverd door Edge Connector?"}
+  C -->|"Nee"| D["Controleer Edge Connector-uitwisseling"]
+  C -->|"Ja"| E{"Projectgegevens in de UNS?"}
+  E -->|"Nee"| F["Controleer koppeling en UMH-ingang"]
+  E -->|"Ja"| G["Controleer ontvangende applicatie"]
 ```
 
 ## Het project staat niet in de ontvangende applicatie

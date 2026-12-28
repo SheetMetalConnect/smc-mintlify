@@ -30,11 +30,15 @@ See [imported data](/qf2odoo/imported-data) for field destinations and prerequis
 The official QuotationFactory Edge Connector links the cloud to the QF2Odoo service. That service imports the project through the required Odoo integration add-on. An optional Odoo workspace adds views and reports.
 
 ```mermaid
-flowchart LR
-  Q["QuotationFactory cloud"] <--> E["Official QF Edge Connector"]
-  E <--> S["QF2Odoo service"]
-  S <--> O["Odoo integration add-on"]
+flowchart TD
+  Q["QuotationFactory"] -->|"Project export"| E["Official QF Edge Connector"]
+  E --> S["QF2Odoo service"]
+  S --> O["Odoo integration add-on"]
   O --> D["Odoo draft quotation"]
+  O -->|"Result and Odoo reference"| S
+  S --> E
+  E --> Q
+  W["Optional QF workspace"] -.-> D
 ```
 
 The service builds on QuotationFactory's official Edge exchange: QuotationFactory supplies its export and receives the result through that route, while the Odoo add-on handles the Odoo side. Keeping those responsibilities separate allows the optional workspace and exchanges to be added where needed. This direct integration does not require a Unified Namespace (UNS).

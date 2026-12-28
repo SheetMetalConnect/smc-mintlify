@@ -8,6 +8,17 @@ QF2Odoo importeert een QF-project naar een Odoo-offerte met bijbehorende technis
 
 [English](/qf2odoo/imported-data)
 
+```mermaid
+flowchart TD
+  E["Projectexport uit QuotationFactory"] --> Q["Bestaande klant en conceptofferte"]
+  Q --> L["Offerteregels en voorwaarden"]
+  Q --> A["Tekeningen en bronbestanden"]
+  L --> P["Artikelen en meerlaagse stuklijsten"]
+  L --> C["Bestaande inkoopartikelen"]
+  P --> M["Bestaande materiaalartikelen"]
+  P --> O["Bewerkingen en QF-instructies"]
+```
+
 ## Offerte en klant
 
 | Gegevens uit QuotationFactory | Waar in Odoo | Wanneer nodig? |

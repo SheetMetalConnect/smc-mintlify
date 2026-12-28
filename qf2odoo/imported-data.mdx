@@ -8,6 +8,17 @@ QF2Odoo imports a QF project into an Odoo quotation and its related engineering 
 
 [Nederlands](/nl/qf2odoo/imported-data)
 
+```mermaid
+flowchart TD
+  E["QuotationFactory project export"] --> Q["Matched customer and draft quotation"]
+  Q --> L["Quotation lines and commercial terms"]
+  Q --> A["Drawings and source export files"]
+  L --> P["Products and multilevel BoMs"]
+  L --> C["Matched purchased articles"]
+  P --> M["Matched raw-material articles"]
+  P --> O["Routing operations and QF instructions"]
+```
+
 ## Quotation and customer
 
 | Data from QuotationFactory | Where in Odoo | Needed when |

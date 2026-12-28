@@ -26,15 +26,15 @@ Zie [geïmporteerde gegevens](/nl/qf2odoo/imported-data) voor vindplaatsen, voor
 ## Het hele proces
 
 ```mermaid
-flowchart TB
-    Q["QuotationFactory: calculeren en exporteren"] --> I["QF2Odoo: conceptofferte aanmaken"]
-    I --> C["Odoo: offerte controleren en klantakkoord verwerken"]
-    C --> O["Odoo: verkooporder bevestigen"]
-    O --> P["Werkvoorbereiding en productie volgens inrichting"]
-    P --> L["Levering bevestigen"]
-    O -->|"Bestelde hoeveelheden"| F["Factuur maken en bevestigen"]
-    L -->|"Geleverde hoeveelheden"| F
-    F --> B["Betaling verwerken en afletteren volgens inrichting"]
+flowchart TD
+  Q["QF-project exporteren"] --> I["Conceptofferte in Odoo"]
+  I --> C["Offerte controleren"]
+  C --> O["Verkooporder bevestigen"]
+  O --> P["Productie volgens inrichting"]
+  P --> L["Levering bevestigen"]
+  O -->|"Bestelde hoeveelheden"| F["Factuur volgens beleid"]
+  L -->|"Geleverde hoeveelheden"| F
+  F --> B["Betaling en aflettering"]
 ```
 
 Het facturatiebeleid bepaalt wanneer aantallen factureerbaar zijn. Bij **Bestelde hoeveelheden** kan dat al na orderbevestiging. Bij **Geleverde hoeveelheden** is een bevestigde levering nodig.

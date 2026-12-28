@@ -41,6 +41,16 @@ Deze handleidingen beschrijven de referentiearchitectuur en de dagelijkse werkwi
 
 QF2Odoo en QF2Oseon verbinden QuotationFactory rechtstreeks met respectievelijk Odoo en Oseon. De UNS-koppelingen publiceren gestructureerde gegevens op een gedeelde Unified Namespace; voor de verdere verwerking is een ingerichte ontvangende applicatie nodig. QF2UNS en Oseon2UNS zijn losse bouwstenen en vormen samen niet vanzelf een kant-en-klare route van QuotationFactory naar Oseon.
 
+```mermaid
+flowchart TD
+  QF["QuotationFactory"] -->|"QF2Odoo"| OD["Odoo 19"]
+  QF <-->|"QF2Oseon"| OS["TRUMPF Oseon en Boost"]
+  QF -->|"QF2UNS"| UNS["Unified Namespace (UNS)"]
+  OD <-->|"Odoo UNS Connector"| UNS
+  OS -->|"Oseon2UNS"| UNS
+  UNS <--> APP["Gekoppelde applicaties"]
+```
+
 <Note>
   De Odoo-handleidingen zijn geschreven voor Odoo 19. Beschikbare schermen, velden en uitwisselingen hangen af van de geïnstalleerde softwareversies en projectinrichting, en kunnen wijzigen wanneer gekoppelde pakketten veranderen. Zie de [disclaimer](/nl/disclaimer) voor versieafhankelijkheid en merkrechten.
 </Note>

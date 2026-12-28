@@ -25,6 +25,16 @@ The Odoo UNS Connector separates shop-floor observations from changes to Odoo pr
 
 Here, **native** means the action changes Odoo's own business records, rather than only recording an external observation.
 
+```mermaid
+flowchart TD
+  B["Matching execution owner"] --> V["Operation observation"]
+  V -->|"Productive time category"| T["Odoo time entry"]
+  V -->|"Operation permission"| G["Complete operation"]
+  G -->|"Order permission"| P["Complete manufacturing order"]
+  E["External lot stock"] --> L["Approved source and lot mapping"]
+  L -->|"Stock booking permission"| S["Book Odoo stock"]
+```
+
 <Note>
 Automatic completion supports the full planned quantity. Partial or scrap completion is not supported by this path. Odoo warnings, required lot information and backorders can prevent completion.
 </Note>

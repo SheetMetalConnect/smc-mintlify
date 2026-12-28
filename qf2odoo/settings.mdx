@@ -20,6 +20,23 @@ QF2Odoo imports quotations as drafts. Optional exchanges and protections decide 
 
 A master-data change in Odoo is not a promise of an immediate update in QF. The exchange starts when QF requests it.
 
+## What the integration handles and what Odoo owns
+
+```mermaid
+flowchart TD
+  QF["QuotationFactory"] -->|"Core import"| D["Odoo draft quotation"]
+  W["Optional QF workspace"] -. "Project views" .-> D
+  M["Odoo master data"] -. "On QF request" .-> QF
+  D --> C["Confirm order in Odoo"]
+  C --> P["Production and delivery"]
+  P -. "Optional status feedback" .-> QF
+  C -->|"Ordered quantities"| I["Invoice by policy"]
+  P -->|"Delivered quantities"| I
+  I --> B["Payment in Odoo"]
+```
+
+Optional settings change the exchange and visible QF fields; order confirmation, production, invoicing and payment remain standard Odoo processes.
+
 ## Protect portal commercial content
 
 With the workspace installed, administrators can use **Protect QF Portal Commercial Content** under **Sales → Settings → QuotationFactory**.

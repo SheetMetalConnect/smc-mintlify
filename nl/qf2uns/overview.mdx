@@ -18,7 +18,7 @@ QF2UNS is een integratiemodule van Sheet Metal Connect die projectexporten en bi
 De officiële QuotationFactory Edge Connector wisselt bestanden uit met QF2UNS. De integratiedienst (worker) leest de projectexport, bewaart de oorspronkelijke gegevens en bijlagen en publiceert projectgegevens via MQTT. Een apart ingerichte UMH-ingang brengt die berichten naar de UNS. Applicaties en databaseprojecties zijn afzonderlijke afnemers.
 
 ```mermaid
-flowchart TB
+flowchart TD
   QF["QuotationFactory"] -->|"Projectexport"| Edge["Officiële QF Edge Connector"]
   Edge -->|"JSON en ZIP"| Worker["QF2UNS-integratiedienst"]
   Worker -->|"Originele data en bijlagen"| Store["Bestandsopslag"]

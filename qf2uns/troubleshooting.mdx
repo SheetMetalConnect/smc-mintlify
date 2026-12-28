@@ -7,13 +7,13 @@ description: "Trace an export from QuotationFactory through the Edge Connector, 
 If a project is missing after a QF2UNS export, identify the last place where it is visible. The Edge Connector, worker, UNS and receiving application each have a separate role.
 
 ```mermaid
-flowchart TB
-  A{"Did QuotationFactory export the project?"} -->|"No or unsure"| B["Check the project and configured export route"]
-  A -->|"Yes"| C{"Did the Edge Connector supply the files?"}
-  C -->|"No"| D["Check the Edge Connector exchange"]
-  C -->|"Yes"| E{"Are the project entities in the UNS?"}
-  E -->|"No"| F["Check worker processing and UMH ingress"]
-  E -->|"Yes"| G["Check the receiving application and its consumer"]
+flowchart TD
+  A{"Exported in QuotationFactory?"} -->|"No or unsure"| B["Check project and export route"]
+  A -->|"Yes"| C{"Files supplied by Edge Connector?"}
+  C -->|"No"| D["Check Edge Connector exchange"]
+  C -->|"Yes"| E{"Project entities in the UNS?"}
+  E -->|"No"| F["Check worker and UMH ingress"]
+  E -->|"Yes"| G["Check receiving application"]
 ```
 
 ## The project is not in the receiving application

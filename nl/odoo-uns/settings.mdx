@@ -33,13 +33,13 @@ Elke handeling heeft eigen voorwaarden:
 **Native** betekent in deze instellingen dat de handeling de eigen registratie van Odoo wijzigt. Alleen een externe waarneming opslaan is een andere handeling.
 
 ```mermaid
-flowchart TB
-    B["Bron en uitvoeringssysteem kloppen"] --> V["Voortgang vastleggen"]
-    V --> T["Tijdregistratie: productieve tijdcategorie nodig"]
-    V --> G["Bewerking gereedmelden: eigen toestemming nodig"]
-    G --> P["Productieorder gereedmelden: ook toestemming voor productieorder nodig"]
-    E["Externe partijvoorraad"] --> L["Bevoegde bron en geldige partijkoppelingen"]
-    L --> S["Voorraad boeken: afzonderlijke toestemming nodig"]
+flowchart TD
+  B["Passend uitvoeringssysteem"] --> V["Voortgang vastleggen"]
+  V -->|"Productieve tijdcategorie"| T["Tijd in Odoo boeken"]
+  V -->|"Toestemming bewerking"| G["Bewerking gereedmelden"]
+  G -->|"Toestemming productieorder"| P["Productieorder gereedmelden"]
+  E["Externe partijvoorraad"] --> L["Bevoegde bron en partijkoppeling"]
+  L -->|"Toestemming voorraadboeking"| S["Voorraad in Odoo boeken"]
 ```
 
 ### Grenzen aan automatische gereedmelding

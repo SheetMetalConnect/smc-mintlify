@@ -18,7 +18,7 @@ QF2UNS is a Sheet Metal Connect integration module that publishes QuotationFacto
 The official QuotationFactory Edge Connector exchanges files with QF2UNS. The worker reads the project export, preserves the original data and attachments, and publishes structured project entities to MQTT. A separately configured UMH ingress brings those messages into the UNS. Applications and database projections are separate consumers.
 
 ```mermaid
-flowchart TB
+flowchart TD
   QF["QuotationFactory"] -->|"Project export"| Edge["Official QF Edge Connector"]
   Edge -->|"JSON and ZIP"| Worker["QF2UNS worker"]
   Worker -->|"Original data and attachments"| Store["File storage"]

@@ -28,14 +28,16 @@ De offerte-import is de basis van QF2Odoo. De werkruimte, uitwisseling van stamg
 ## Wat doet de koppeling, wat doet Odoo?
 
 ```mermaid
-flowchart LR
-    Q["QF2Odoo: project importeren"] --> C["Odoo: offerte controleren en bevestigen"]
-    C --> P["Odoo: productie en levering"]
-    C -->|"Bestelde hoeveelheden"| F["Odoo: facturatie volgens facturatiebeleid"]
-    P -->|"Geleverde hoeveelheden"| F
-    F --> B["Odoo: betaling"]
-    W["Optionele QF-werkruimte: projecten volgen"] --- Q
-    R["Optionele uitwisseling: stamgegevens en statussen"] --- Q
+flowchart TD
+  QF["QuotationFactory"] -->|"Offerte-import"| D["Conceptofferte in Odoo"]
+  W["Optionele QF-werkruimte"] -. "Projectoverzichten" .-> D
+  M["Odoo-stamgegevens"] -. "Op verzoek van QF" .-> QF
+  D --> C["Order bevestigen in Odoo"]
+  C --> P["Productie en levering"]
+  P -. "Optionele statussen" .-> QF
+  C -->|"Bestelde aantallen"| I["Facturatie volgens beleid"]
+  P -->|"Geleverde aantallen"| I
+  I --> B["Betaling in Odoo"]
 ```
 
 De opties hieronder veranderen de uitwisseling en de zichtbare QF-gegevens. Orderbevestiging en de verdere afhandeling blijven de gebruikelijke Odoo-processen.

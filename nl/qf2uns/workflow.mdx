@@ -9,13 +9,13 @@ Een QF2UNS-export begint in QuotationFactory. Daarna komen projectgegevens besch
 ## Van calculatie naar gekoppelde applicatie
 
 ```mermaid
-flowchart TB
-  A["Bereken het project in QuotationFactory"] --> B["Exporteer naar ERP via de ingestelde QF-route"]
-  B --> C["Edge Connector levert projectbestanden"]
-  C --> D["QF2UNS bewaart bestanden en publiceert projectgegevens"]
-  D --> E["UMH-ingang brengt berichten naar de UNS"]
-  E --> F["Een ingerichte afnemer verwerkt het project"]
-  F --> G["Controleer het project in die applicatie"]
+flowchart TD
+  A["Calculeren in QuotationFactory"] --> B["Exporteren via ingestelde QF-route"]
+  B --> C["Edge Connector levert bestanden"]
+  C --> D["QF2UNS bewaart bestanden en publiceert"]
+  D --> E["UMH-ingang naar UNS"]
+  E --> F["Ingerichte afnemer verwerkt gegevens"]
+  F --> G["Project controleren in applicatie"]
 ```
 
 1. **Exporteer het project.** Gebruik de gewone ERP-export in QuotationFactory of de exportinstellingen die voor de installatie zijn afgesproken. De Edge Connector levert de projectbestanden.
@@ -28,13 +28,13 @@ flowchart TB
 Een nieuwe export wordt als revisie verwerkt. De koppeling bewaart een revisiekenmerk en publiceert een overzicht van de verwachte projectgegevens. Een ontvangend systeem kan die kenmerken en het overzicht gebruiken om revisies te onderscheiden en de projectgegevens te controleren.
 
 ```mermaid
-flowchart TB
-  A["Projectexport"] --> B["Export krijgt revisiereferentie"]
-  B --> C["Projectgegevens en revisieoverzicht publiceren"]
+flowchart TD
+  A["Projectexport"] --> B["Revisiereferentie toekennen"]
+  B --> C["Project en revisieoverzicht publiceren"]
   C --> D{"Publicatie onderbroken?"}
   D -->|"Nee"| E["Bevestigen en archiveren"]
-  D -->|"Ja"| F["Opnieuw proberen kan berichten herhalen"]
-  F --> G["Ontvangend systeem herkent herhaalde gegevens"]
+  D -->|"Ja"| F["Herhaling kan berichten herhalen"]
+  F --> G["Afnemer herkent herhaalde gegevens"]
   F --> C
 ```
 

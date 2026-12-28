@@ -47,14 +47,15 @@ Na bevestiging bepalen de voorraad- en aanvullingsregels van Odoo hoe het werk v
 ## Hoe lopen de gegevens?
 
 ```mermaid
-flowchart LR
-    Q["QuotationFactory"] -->|"Projectexport"| E["Officiële Edge Connector"]
-    E --> I["QF2Odoo-integratiedienst"]
-    I --> O["Odoo met integratie-uitbreiding"]
-    O -->|"Importresultaat en Odoo-referentie"| I
-    I --> E
-    E --> Q
-    W["Optionele QF-werkruimte"] --- O
+flowchart TD
+  Q["QuotationFactory"] -->|"Projectexport"| E["Officiële QF Edge Connector"]
+  E --> I["QF2Odoo-integratiedienst"]
+  I --> O["Odoo met integratie-uitbreiding"]
+  O --> D["Conceptofferte in Odoo"]
+  O -->|"Resultaat en Odoo-referentie"| I
+  I --> E
+  E --> Q
+  W["Optionele QF-werkruimte"] -.-> D
 ```
 
 De import kan ook stuklijsten met meerdere niveaus, bewerkingen en tekeningen bevatten.

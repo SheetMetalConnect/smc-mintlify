@@ -1,9 +1,17 @@
 ---
 title: "Oseon2UNS: Oseon-gegevens op de datahub"
 sidebarTitle: "Overzicht"
-description: "Maak productiegegevens uit Oseon en TruTops beschikbaar voor gekoppelde toepassingen."
+description: "Integratiemodule van Sheet Metal Connect die productiegegevens uit TRUMPF Oseon en TruTops beschikbaar maakt op een Unified Namespace, met optionele terugmelding."
+keywords:
+  - "Sheet Metal Connect"
+  - "Oseon2UNS"
+  - "TRUMPF Oseon"
+  - "TruTops"
+  - "Unified Namespace"
+  - "productiedata plaatbewerking"
 ---
-Oseon2UNS brengt productiegegevens uit TRUMPF Oseon en TruTops naar een datahub. Gekoppelde toepassingen kunnen dezelfde broninformatie gebruiken zonder elk een eigen verbinding met Oseon te bouwen.
+
+Oseon2UNS is een integratiemodule van Sheet Metal Connect die productiegegevens uit TRUMPF Oseon en TruTops publiceert op een Unified Namespace (UNS). Aangesloten ERP-, plannings- en werkvloertoepassingen lezen uit dezelfde gedeelde datalaag, zonder dat elk pakket een eigen koppeling met Oseon hoeft te onderhouden.
 
 [English](/oseon2uns/overview)
 
@@ -27,6 +35,10 @@ Afhankelijk van de bronnen en inrichting gaat het om orders, bewerkingen, onderd
 
 Als de route is ingericht en de installatie het ondersteunt, kan een toepassing geselecteerde productieterugmeldingen sturen, zoals een bewerking starten, aantallen melden of een bewerking afronden. Andere acties kunnen per installatie worden ingericht. De toepassing stuurt een verzoek via de datahub; de koppeling gebruikt de Oseon-interface en geeft een resultaat terug. Ontvangst bewijst nog niet dat Oseon de wijziging heeft verwerkt.
 
-Een inrichting die alleen leest, heeft de terugmeldkoppeling niet nodig. Beschikbare gegevens en acties hangen af van de TRUMPF-interfaces, toepassing en afgesproken inrichting. De koppeling levert geen standaard bedienscherm mee.
+Een inrichting die alleen leest, heeft de terugmeldkoppeling niet nodig. De koppeling levert geen standaard bedienscherm mee.
 
-[Volg het proces](/nl/oseon2uns/workflow) · [Oseon2UNS op de website](https://sheetmetalconnect.com/nl/integraties/oseon2uns)
+<Note>
+  Beschikbare gegevens, leesintervallen en optionele terugmeldacties hangen af van de geïnstalleerde TRUMPF Oseon- en TruTops-versies, vrijgegeven interfaces en de projectinrichting. Zie de [disclaimer](/nl/disclaimer).
+</Note>
+
+[Volg het proces](/nl/oseon2uns/workflow) · [Oseon2UNS op sheetmetalconnect.com](https://sheetmetalconnect.com/nl/integraties/oseon2uns)

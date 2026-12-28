@@ -1,9 +1,17 @@
 ---
 title: "Oseon2UNS: Oseon data on the hub"
 sidebarTitle: "Overview"
-description: "Make Oseon and TruTops production information available to connected applications."
+description: "Sheet Metal Connect module publishing TRUMPF Oseon and TruTops production data to a Unified Namespace, with optional configured feedback."
+keywords:
+  - "Sheet Metal Connect"
+  - "Oseon2UNS"
+  - "TRUMPF Oseon"
+  - "TruTops"
+  - "Unified Namespace"
+  - "sheet metal shop floor data"
 ---
-Oseon2UNS makes production information from TRUMPF Oseon and TruTops available on a data hub. Connected applications can use that information without each building a separate connection to Oseon.
+
+Oseon2UNS is a Sheet Metal Connect integration module that publishes production information from TRUMPF Oseon and TruTops to a Unified Namespace (UNS). Connected ERP, planning and shop-floor applications read from one shared data layer instead of maintaining separate point-to-point connections to Oseon.
 
 [Nederlands](/nl/oseon2uns/overview)
 
@@ -27,6 +35,10 @@ Depending on sources and configuration, data can include orders, operations, par
 
 Where enabled and supported by the installation, an application can send selected production feedback, such as operation start, quantity or completion. Other actions can be configured per installation. The application sends a request through the hub; the integration uses the Oseon interface and returns a result. Receipt is not proof that Oseon applied the change.
 
-A read-only setup needs no write-back component. Available data and actions depend on the TRUMPF interfaces, application and agreed configuration. The integration does not supply a standard operator dashboard.
+A read-only setup needs no write-back component. The integration does not supply a standard operator dashboard.
 
-[Follow the workflow](/oseon2uns/workflow) · [Oseon2UNS on the website](https://sheetmetalconnect.com/integrations/oseon2uns)
+<Note>
+  Available records, read intervals and optional write-back actions depend on your installed TRUMPF Oseon and TruTops releases, licensed interfaces and agreed project configuration. See the [disclaimer](/disclaimer).
+</Note>
+
+[Follow the workflow](/oseon2uns/workflow) · [Oseon2UNS on sheetmetalconnect.com](https://sheetmetalconnect.com/integrations/oseon2uns)

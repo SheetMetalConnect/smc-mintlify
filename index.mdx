@@ -1,44 +1,51 @@
 ---
 title: "Sheet Metal Connect integration guides"
 sidebarTitle: "Overview"
-description: "Explore integrations for QuotationFactory, Odoo, Oseon and the Unified Namespace, and follow each exchange in daily work."
+description: "Production-tested integrations between quoting, ERP, CAM, MES and a Unified Namespace for sheet-metal fabricators using QuotationFactory, Odoo and TRUMPF Oseon."
 keywords:
   - "Sheet Metal Connect"
-  - "integrations"
+  - "sheet metal fabrication integrations"
+  - "QuotationFactory"
   - "Odoo 19"
+  - "TRUMPF Oseon"
+  - "TruTops Boost"
+  - "Unified Namespace"
+  - "ERP CAM MES integration"
 ---
 
-Sheet Metal Connect integrations connect quotation and production systems, either directly or through a shared data layer. These guides explain what each integration does and how your team uses it.
+Sheet Metal Connect designs, configures and maintains production-tested integrations between quoting, ERP, CAM, MES and a shared Unified Namespace (UNS) for sheet-metal fabricators and metalworking companies. Each integration combines modular building blocks adapted to a shop's installed software, machines, routing codes and work rules, so teams stop rekeying orders between systems.
+
+These guides describe the reference architecture and daily workflow for each integration module.
 
 [Nederlands](/nl/index)
 
 <Columns cols={2}>
   <Card title="QF2Odoo" icon="file-invoice" href="/qf2odoo/overview">
-    Bring a QuotationFactory project into Odoo as a draft quotation.
+    Import QuotationFactory calculations into Odoo as draft quotations with parts, bills of materials, routing operations and drawings.
   </Card>
 
   <Card title="Odoo UNS Connector" icon="industry" href="/odoo-uns/overview">
-    Share manufacturing information and receive authorized shop-floor feedback.
+    Publish Odoo manufacturing orders to the shop floor and process authorized time, progress and stock feedback.
   </Card>
   <Card title="QF2Oseon" icon="industry" href="/qf2oseon/overview">
-    Check bent-part manufacturability and pass QuotationFactory exports directly to Oseon and Boost.
+    Run TruTops Boost bend feasibility checks from QuotationFactory and transfer parts and orders directly to TRUMPF Oseon.
   </Card>
 
   <Card title="QF2UNS" icon="diagram-project" href="/qf2uns/overview">
-    Make QuotationFactory exports and attachments available through the data hub for connected systems.
+    Publish QuotationFactory project exports and attachments to a Unified Namespace for connected ERP, MES and shop-floor consumers.
   </Card>
 
   <Card title="Oseon2UNS" icon="diagram-project" href="/oseon2uns/overview">
-    Bring Oseon data into the data hub and use configured write-back where enabled.
+    Expose TRUMPF Oseon and TruTops production data on a Unified Namespace, with optional configured feedback to Oseon.
   </Card>
 </Columns>
 
 ## Direct or through the data hub
 
-QF2Odoo and QF2Oseon connect QuotationFactory directly to Odoo and Oseon respectively. The UNS integrations bring data into a shared data layer; a configured receiving application is still needed to process it. QF2UNS and Oseon2UNS do not automatically form a ready-made QuotationFactory-to-Oseon route.
+QF2Odoo and QF2Oseon connect QuotationFactory directly to Odoo and Oseon respectively. The UNS integrations publish structured data to a shared Unified Namespace, where a configured receiving application processes it. QF2UNS and Oseon2UNS are independent building blocks and do not automatically form a ready-made QuotationFactory-to-Oseon route.
 
 <Note>
-  The Odoo guides cover Odoo 19. Available screens and exchanges depend on your installed release and configuration.
+  The Odoo guides describe Odoo 19. Available screens, fields and data exchanges depend on your installed software releases and agreed project configuration, and may change as connected systems evolve. See the [disclaimer](/disclaimer) for version and trademark details.
 </Note>
 
-See [all integrations](https://sheetmetalconnect.com/integrations) for commercial information.
+See [all integrations on sheetmetalconnect.com](https://sheetmetalconnect.com/integrations) for project options and commercial information.

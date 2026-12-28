@@ -1,14 +1,16 @@
 ---
 title: "Odoo UNS Connector: connect production work"
 sidebarTitle: "Overview"
-description: "See how Odoo production information reaches connected systems and how authorized feedback returns to Odoo."
+description: "Sheet Metal Connect integration between Odoo 19 Manufacturing and a Unified Namespace for shop-floor order snapshots, progress, time and stock feedback."
 keywords:
+  - "Sheet Metal Connect"
   - "Odoo UNS Connector"
-  - "Odoo 19"
-  - "production"
+  - "Odoo 19 Manufacturing"
+  - "Unified Namespace"
+  - "shop floor ERP MES integration"
 ---
 
-The Odoo UNS Connector shares manufacturing information with connected shop-floor systems and brings authorized feedback back to Odoo. Your team can follow the work without treating every observation as an automatic production booking.
+The Odoo UNS Connector is a modular Sheet Metal Connect integration that links Odoo Manufacturing to connected shop-floor systems through a Unified Namespace (UNS). Configured per shop and work center, it publishes manufacturing order snapshots and processes authorized progress, time and stock feedback without turning every shop-floor observation into an automatic ERP booking.
 
 [Nederlands](/nl/odoo-uns/overview)
 
@@ -47,7 +49,11 @@ Feedback can record an observation. Depending on separate permissions and instal
 
 Optional stock extensions keep external stock observations separate from native Odoo bookings. Additional capabilities can support authorized stock corrections, consumption using actual lots, and publication of received lots for products configured to participate. Manufacturing-order completion from feedback is limited to the full planned quantity. The [settings guide](/odoo-uns/settings) explains the boundaries.
 
-Continue with the [daily workflow](/odoo-uns/workflow) or [troubleshooting](/odoo-uns/troubleshooting). See the [product page](https://sheetmetalconnect.com/integrations/odoo-uns-connector) for commercial information.
+<Note>
+  These guides describe Odoo 19. Available screens, modules and feedback actions depend on your installed software releases and agreed project configuration. See the [disclaimer](/disclaimer).
+</Note>
+
+Continue with the [daily workflow](/odoo-uns/workflow) or [troubleshooting](/odoo-uns/troubleshooting). See [Odoo UNS Connector on sheetmetalconnect.com](https://sheetmetalconnect.com/integrations/odoo-uns-connector) for project options and commercial information.
 
 <Columns cols={2}>
   <Card icon="diagram-project" title="How the exchange works" href="/odoo-uns/architecture">See why snapshots, custody and feedback have separate outcomes.</Card>

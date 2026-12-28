@@ -1,41 +1,48 @@
 ---
-title: "Handleidingen voor calculatie en productie"
+title: "Integratiehandleidingen voor plaatbewerking en metaalbedrijven"
 sidebarTitle: "Overzicht"
-description: "Lees hoe koppelingen voor QuotationFactory, Odoo, Oseon en de Unified Namespace gegevens uitwisselen in het dagelijks werk."
+description: "In de praktijk beproefde koppelingen tussen calculatie, ERP, CAM, MES en de Unified Namespace voor plaatbewerkers met QuotationFactory, Odoo en TRUMPF Oseon."
 keywords:
   - "Sheet Metal Connect"
-  - "integratie"
-  - "handleiding"
+  - "integraties plaatbewerking"
+  - "QuotationFactory"
+  - "Odoo 19"
+  - "TRUMPF Oseon"
+  - "TruTops Boost"
+  - "Unified Namespace"
+  - "ERP CAM MES koppeling"
 ---
 
-Sheet Metal Connect koppelt calculatie- en productiesystemen rechtstreeks of via een gedeelde datalaag. Deze handleidingen beschrijven wat de koppelingen doen en hoe de uitwisseling werkt.
+Sheet Metal Connect ontwerpt, configureert en onderhoudt in de praktijk beproefde koppelingen tussen calculatie, ERP, CAM, MES en een gedeelde Unified Namespace (UNS) voor plaatbewerkers en metaalbedrijven. Elke koppeling bestaat uit modulaire bouwstenen die worden afgestemd op het machinepark, de geïnstalleerde pakketten en de bewerkingscodes van het bedrijf, zodat orders niet handmatig tussen systemen hoeven te worden overgetypt.
+
+Deze handleidingen beschrijven de referentiearchitectuur en de dagelijkse werkwijze per integratiemodule.
 
 [English](/index)
 
 <Columns cols={2}>
   <Card title="QF2Odoo" icon="file-invoice" href="/nl/qf2odoo/overview">
-    Van QuotationFactory-project naar conceptofferte in Odoo, met artikelen, stuklijsten, bewerkingen en bijlagen.
+    Zet een QuotationFactory-calculatie om in een conceptofferte in Odoo, inclusief artikelen, stuklijsten, bewerkingen en tekeningen.
   </Card>
   <Card title="Odoo UNS Connector" icon="industry" href="/nl/odoo-uns/overview">
-    Productieorders naar aangesloten systemen. Voortgang, tijd en andere terugmeldingen naar Odoo, volgens de ingestelde bevoegdheden.
+    Deel productieorders uit Odoo met de werkvloer en verwerk geautoriseerde terugmeldingen voor voortgang, tijd en voorraad.
   </Card>
   <Card title="QF2Oseon" icon="industry" href="/nl/qf2oseon/overview">
-    Controleer de maakbaarheid van kantdelen en geef QuotationFactory-exporten rechtstreeks door aan Oseon en Boost.
+    Voer vanuit QuotationFactory kantcontroles uit in TruTops Boost en draag artikelen en orders rechtstreeks over aan TRUMPF Oseon.
   </Card>
   <Card title="QF2UNS" icon="diagram-project" href="/nl/qf2uns/overview">
-    Maak QuotationFactory-exporten en bijlagen via de datahub beschikbaar voor aangesloten systemen.
+    Publiceer QuotationFactory-exporten en bijlagen op een Unified Namespace voor aangesloten ERP-, MES- en werkvloertoepassingen.
   </Card>
   <Card title="Oseon2UNS" icon="diagram-project" href="/nl/oseon2uns/overview">
-    Breng Oseon-gegevens naar de datahub en gebruik terugschrijven waar dit is ingericht en ingeschakeld.
+    Breng productiegegevens uit TRUMPF Oseon en TruTops naar een Unified Namespace, met optioneel terugschrijven naar Oseon.
   </Card>
 </Columns>
 
 ## Rechtstreeks of via de datahub
 
-QF2Odoo en QF2Oseon verbinden QuotationFactory rechtstreeks met respectievelijk Odoo en Oseon. De UNS-koppelingen brengen gegevens naar een gedeelde datalaag; voor verwerking is een ingerichte ontvangende applicatie nodig. QF2UNS en Oseon2UNS vormen samen niet vanzelf een kant-en-klare route van QuotationFactory naar Oseon.
+QF2Odoo en QF2Oseon verbinden QuotationFactory rechtstreeks met respectievelijk Odoo en Oseon. De UNS-koppelingen publiceren gestructureerde gegevens op een gedeelde Unified Namespace; voor de verdere verwerking is een ingerichte ontvangende applicatie nodig. QF2UNS en Oseon2UNS zijn losse bouwstenen en vormen samen niet vanzelf een kant-en-klare route van QuotationFactory naar Oseon.
 
 <Note>
-  De beschikbare schermen en functies hangen af van de geïnstalleerde versie en inrichting. Optionele functies staan in deze handleidingen afzonderlijk beschreven.
+  De Odoo-handleidingen zijn geschreven voor Odoo 19. Beschikbare schermen, velden en uitwisselingen hangen af van de geïnstalleerde softwareversies en projectinrichting, en kunnen wijzigen wanneer gekoppelde pakketten veranderen. Zie de [disclaimer](/nl/disclaimer) voor versieafhankelijkheid en merkrechten.
 </Note>
 
-Bekijk [alle integraties op de website](https://sheetmetalconnect.com/nl/integraties) voor het volledige aanbod.
+Bekijk [alle integraties op sheetmetalconnect.com](https://sheetmetalconnect.com/nl/integraties) voor het volledige aanbod en projectinformatie.

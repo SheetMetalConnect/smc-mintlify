@@ -1,10 +1,17 @@
 ---
 title: "QF2UNS: QuotationFactory data in the UNS"
 sidebarTitle: "Overview"
-description: "Follow QuotationFactory exports through the official Edge Connector into a Unified Namespace, with original files and optional feedback."
+description: "Sheet Metal Connect module publishing QuotationFactory calculations and drawings through the official Edge Connector to a Unified Namespace."
+keywords:
+  - "Sheet Metal Connect"
+  - "QF2UNS"
+  - "QuotationFactory"
+  - "Unified Namespace"
+  - "United Manufacturing Hub"
+  - "sheet metal quoting integration"
 ---
 
-QF2UNS makes a QuotationFactory project available to connected systems through a Unified Namespace (UNS). The calculation remains in QuotationFactory; a receiving application can use the exported project data without someone retyping it.
+QF2UNS is a Sheet Metal Connect integration module that publishes QuotationFactory project exports and attachments to a Unified Namespace (UNS). QuotationFactory remains the quoting engine while connected ERP, MES or custom shop-floor applications consume the structured project data without manual re-entry.
 
 ## How the pieces fit
 
@@ -32,4 +39,8 @@ The estimator continues to calculate and export in QuotationFactory. QF2UNS tran
 
 The worker sends a confirmation through the Edge Connector after publication, or after a configured downstream acknowledgement. A confirmation is a file handoff, not proof that QuotationFactory accepted it or that a consuming application completed a business process. Status feedback is optional and depends on the connected producer.
 
-[Follow an export](/qf2uns/workflow) · [Find a missing project](/qf2uns/troubleshooting) · [Nederlands](/nl/qf2uns/overview) · [QF2UNS on the website](https://sheetmetalconnect.com/integrations/qf2uns)
+<Note>
+  Published fields, storage layout and optional status feedback depend on your QuotationFactory release, connected consumers and agreed project configuration. See the [disclaimer](/disclaimer).
+</Note>
+
+[Follow an export](/qf2uns/workflow) · [Find a missing project](/qf2uns/troubleshooting) · [Nederlands](/nl/qf2uns/overview) · [QF2UNS on sheetmetalconnect.com](https://sheetmetalconnect.com/integrations/qf2uns)

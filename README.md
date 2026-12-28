@@ -1,55 +1,46 @@
-# Mintlify Starter Kit
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="smc-mintlify" width="100%">
+</p>
 
-Use the starter kit to get your docs deployed and ready to customize.
+<h1 align="center">smc-mintlify</h1>
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+How a quote becomes work on the shop floor without anyone typing it twice. This is the source of [docs.sheetmetalconnect.com](https://docs.sheetmetalconnect.com), the public guides to the Sheet Metal Connect integrations, in English and Dutch.
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+| Repository | Responsibility |
+|---|---|
+| smc-mintlify · you are here | Source of the documentation site |
+| [🔧 BySoft.Integration](https://github.com/SheetMetalConnect/BySoft.Integration) | Open integration between QuotationFactory and Bystronic BySoft CAM |
+| [🧱 umh-core-stack](https://github.com/SheetMetalConnect/umh-core-stack) | Starter kit that runs the Unified Namespace |
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+## How it works
 
-## AI-assisted writing
+```mermaid
+flowchart TD
+    QF["QuotationFactory"] -->|"QF2Odoo"| OD["Odoo"]
+    QF <-->|"QF2Oseon"| OS["TRUMPF Oseon"]
+    QF -->|"QF2UNS"| UNS["Unified Namespace"]
+    OD <-->|"Odoo UNS Connector"| UNS
+    OS -->|"Oseon2UNS"| UNS
+```
 
-Set up your AI coding tool to work with Mintlify:
+## Use
+
+| Guide | Contents |
+|---|---|
+| [Mintlify CLI](https://www.mintlify.com/docs/cli/install) | Install and configure |
+| [QF2Odoo](qf2odoo), [QF2Oseon](qf2oseon), [QF2UNS](qf2uns), [Odoo UNS Connector](odoo-uns), [Oseon2UNS](oseon2uns), [all guides in Dutch](nl) and [changelog](CHANGELOG.md) | Components and changelogs |
+| [Verification guide](.agents/skills/verify-smc-mintlify/SKILL.md) | Reproducible checks |
+| [Mintlify deployments](https://www.mintlify.com/docs/deploy/deployments) | Operate and recover |
+
+Preview the site locally with the Mintlify CLI:
 
 ```bash
-npx skills add https://mintlify.com/docs
-```
-
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
-
-See the guides for [Claude Code](https://www.mintlify.com/docs/guides/claude-code), [Codex](https://www.mintlify.com/docs/guides/codex), [Cursor](https://www.mintlify.com/docs/guides/cursor), and [Devin Desktop](https://www.mintlify.com/docs/guides/devin-desktop) for tool-specific setup.
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
 npm i -g mint
-```
-
-Run the following command at the root of your documentation, where your `docs.json` is located:
-
-```
 mint dev
 ```
 
-View your local preview at `http://localhost:3000`.
+## Disclaimer
 
-## Publishing changes
+Shared as an open-source contribution under the [MIT licence](LICENSE), as is and without warranty of any kind. Things can change without notice. Odoo, QuotationFactory, TRUMPF, Oseon, Bystronic, BySoft and other product names are trademarks of their respective owners; naming them implies no affiliation or endorsement. Everything here is generic and contains no customer-specific information.
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
-
-## Need help?
-
-### Troubleshooting
-
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+For customer-specific requests, contact [Sheet Metal Connect](https://sheetmetalconnect.com/contact).

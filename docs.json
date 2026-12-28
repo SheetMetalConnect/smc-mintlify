@@ -88,6 +88,23 @@
                 {
                   "label": "Disclaimer",
                   "href": "/disclaimer"
+                },
+                {
+                  "label": "Start a Project",
+                  "href": "https://sheetmetalconnect.com/contact"
+                }
+              ]
+            },
+            {
+              "header": "Discovery",
+              "items": [
+                {
+                  "label": "Preferred on Google",
+                  "href": "https://www.google.com/preferences/source?q=sheetmetalconnect.com"
+                },
+                {
+                  "label": "LLM Index (llms.txt)",
+                  "href": "https://sheetmetalconnect.com/llms.txt"
                 }
               ]
             },
@@ -175,6 +192,23 @@
                 {
                   "label": "Disclaimer",
                   "href": "/nl/disclaimer"
+                },
+                {
+                  "label": "Start een project",
+                  "href": "https://sheetmetalconnect.com/nl/contact"
+                }
+              ]
+            },
+            {
+              "header": "Ontdekken",
+              "items": [
+                {
+                  "label": "Voorkeursbron op Google",
+                  "href": "https://www.google.com/preferences/source?q=sheetmetalconnect.com"
+                },
+                {
+                  "label": "LLM-index (llms.txt)",
+                  "href": "https://sheetmetalconnect.com/llms.txt"
                 }
               ]
             },
@@ -197,22 +231,35 @@
     ]
   },
   "logo": {
-    "light": "https://sheetmetalconnect.com/brand/modern/modern-logo.svg",
-    "dark": "https://sheetmetalconnect.com/brand/modern/modern-logo-white.svg",
+    "light": "/images/smc-logo-charcoal.svg",
+    "dark": "/images/smc-logo-whiteout.svg",
     "href": "/index"
   },
   "navbar": {
     "links": [
       {
-        "href": "https://sheetmetalconnect.com",
-        "label": "Website"
+        "href": "https://www.google.com/preferences/source?q=sheetmetalconnect.com",
+        "label": "Preferred on Google"
+      },
+      {
+        "href": "https://sheetmetalconnect.com/contact",
+        "label": "Start a Project"
       }
     ]
   },
   "contextual": {
     "options": [
       "copy",
-      "view"
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      {
+        "title": "Preferred source on Google",
+        "description": "Prioritize Sheet Metal Connect in Google Search",
+        "icon": "star",
+        "href": "https://www.google.com/preferences/source?q=sheetmetalconnect.com"
+      }
     ]
   },
   "description": "Practical guides to Sheet Metal Connect integrations for quotation, production systems and the Unified Namespace.",
